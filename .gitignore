@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+extracted_parts/
+nlm_sources/
+graphify-out/
+aistudio_scripts/
+read_scripts/
+consumed_wavs.json
+convert_wav_batch.py
+concat_mp3.py
+.DS_Store
+Thumbs.db
